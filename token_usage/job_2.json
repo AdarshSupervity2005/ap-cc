@@ -1,0 +1,1854 @@
+{
+  "job_id": 2,
+  "created_at": "2025-07-11T04:29:55.216758",
+  "operations": [
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:29:55.216602",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1157
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:29:56.214635",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1491
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:29:58.258694",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 11,
+        "total_tokens": 555
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:29:59.501587",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2277
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:30:00.478988",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 13,
+        "total_tokens": 913
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:30:05.295267",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 11,
+        "total_tokens": 1522
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:59:13.186579",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1139
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:59:15.105524",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1550
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T04:59:16.551245",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2314
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:59:16.837194",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 11,
+        "total_tokens": 555
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:59:19.429880",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 13,
+        "total_tokens": 913
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T04:59:21.684669",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 11,
+        "total_tokens": 1522
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:02:17.262325",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1145
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:02:19.026367",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1581
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:02:19.843244",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2271
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:02:21.698571",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 11,
+        "total_tokens": 555
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:02:24.245899",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 13,
+        "total_tokens": 913
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:02:25.201859",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 11,
+        "total_tokens": 1522
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:03:36.668901",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1143
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:03:37.937905",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1653
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:03:41.116281",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2407
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:03:43.653284",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 31,
+        "total_tokens": 1602
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:03:49.990716",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 39,
+        "total_tokens": 2622
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:03:58.099596",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 46,
+        "total_tokens": 4621
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:09:21.009734",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1111
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:09:22.330531",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1509
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:09:24.366490",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2256
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:09:28.712574",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 12,
+        "total_tokens": 1814
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:09:31.382775",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 18,
+        "total_tokens": 2168
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:09:35.074106",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 32,
+        "total_tokens": 2857
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:17:05.197753",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1076
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:17:05.797478",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1320
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:17:09.726927",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2409
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:17:11.211442",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 45,
+        "total_tokens": 1293
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:17:17.187164",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 60,
+        "total_tokens": 2171
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:17:20.058038",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 47,
+        "total_tokens": 3449
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:23:59.281143",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1123
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:24:01.410323",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1699
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:24:03.887819",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2460
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:24:07.904892",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 1,
+        "total_tokens": 1855
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:24:11.653214",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 50,
+        "total_tokens": 2119
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:24:14.019370",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 31,
+        "total_tokens": 2972
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:29:05.438851",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1067
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:29:07.575975",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1545
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:29:09.371160",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2408
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:29:12.500556",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 26,
+        "total_tokens": 1512
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:29:17.352498",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 44,
+        "total_tokens": 2319
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:29:22.696326",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 26,
+        "total_tokens": 3503
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:32:47.625111",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1145
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:32:48.856624",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1468
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:32:53.092430",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2667
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:32:57.392310",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 31,
+        "total_tokens": 1714
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:33:03.353094",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 37,
+        "total_tokens": 2877
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:33:05.336822",
+      "token_usage": {
+        "input_tokens": 900,
+        "output_tokens": 23,
+        "total_tokens": 3794
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:35:50.586983",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1036
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:35:54.062215",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1705
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:35:55.100654",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2407
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:35:59.947923",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 10,
+        "total_tokens": 2018
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:36:04.755162",
+      "token_usage": {
+        "input_tokens": 1511,
+        "output_tokens": 26,
+        "total_tokens": 2631
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:36:10.456148",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 17,
+        "total_tokens": 3776
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:41:39.029032",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1145
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:41:40.352869",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1512
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:41:43.333885",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2333
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:41:49.422656",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 22,
+        "total_tokens": 2115
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:41:52.214077",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 10,
+        "total_tokens": 2514
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:41:53.984077",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 41,
+        "total_tokens": 3283
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:49:19.778447",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1107
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:49:20.210827",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1229
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:49:23.237653",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2391
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:49:25.520296",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 13,
+        "total_tokens": 1163
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:49:31.334205",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 19,
+        "total_tokens": 2536
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:49:33.693102",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 41,
+        "total_tokens": 2960
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:56:42.619882",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1213
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:56:44.589671",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1564
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T05:56:46.214137",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2341
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:56:52.207431",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 4,
+        "total_tokens": 1950
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:56:55.575529",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 30,
+        "total_tokens": 2564
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T05:57:00.895923",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 35,
+        "total_tokens": 3831
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:28:33.715533",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1112
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:28:34.672310",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1514
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:28:35.941241",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2258
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:28:42.859179",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 1,
+        "total_tokens": 1951
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:28:44.688063",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 27,
+        "total_tokens": 2859
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:28:49.953012",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 47,
+        "total_tokens": 3849
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:42:13.415649",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1145
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:42:14.164372",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1569
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T06:42:16.350906",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2353
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:42:23.293067",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 20,
+        "total_tokens": 2248
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:42:24.860964",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 5,
+        "total_tokens": 2502
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T06:42:30.179767",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 29,
+        "total_tokens": 3957
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:13:59.659661",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1043
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:14:00.622279",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1340
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:14:02.711996",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2242
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:14:05.020078",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 13,
+        "total_tokens": 1205
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:14:12.054967",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 1,
+        "total_tokens": 2860
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:14:16.049903",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 11,
+        "total_tokens": 3622
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:48:12.267132",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1116
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:48:14.142694",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1601
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:48:17.307249",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2603
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:48:22.522254",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 20,
+        "total_tokens": 2340
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:48:24.830189",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 38,
+        "total_tokens": 2467
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:48:27.403646",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 46,
+        "total_tokens": 3615
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:55:43.590291",
+      "token_usage": {
+        "input_tokens": 645,
+        "output_tokens": 10,
+        "total_tokens": 1142
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:55:44.043762",
+      "token_usage": {
+        "input_tokens": 903,
+        "output_tokens": 8,
+        "total_tokens": 1486
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-11T07:55:46.405197",
+      "token_usage": {
+        "input_tokens": 1419,
+        "output_tokens": 8,
+        "total_tokens": 2371
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "5100081802-quality report privathvi pdf.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:55:52.791886",
+      "token_usage": {
+        "input_tokens": 544,
+        "output_tokens": 45,
+        "total_tokens": 2096
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "Prithavi Realcon - Contract - F.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:55:56.368705",
+      "token_usage": {
+        "input_tokens": 1544,
+        "output_tokens": 29,
+        "total_tokens": 2808
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 2,
+      "filename": "7459576.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-11T07:55:58.267436",
+      "token_usage": {
+        "input_tokens": 926,
+        "output_tokens": 17,
+        "total_tokens": 3495
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    }
+  ],
+  "summary": {
+    "total_input_tokens": 107094,
+    "total_output_tokens": 1789,
+    "total_tokens": 217716,
+    "operations_count": 108,
+    "files_processed": [
+      "5100081802-quality report privathvi pdf.pdf",
+      "7459576.pdf",
+      "Prithavi Realcon - Contract - F.pdf"
+    ]
+  },
+  "updated_at": "2025-07-11T07:55:58.267893"
+}

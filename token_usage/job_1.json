@@ -1,0 +1,295 @@
+{
+  "job_id": 1,
+  "created_at": "2025-07-10T12:31:26.090686",
+  "operations": [
+    {
+      "job_id": 1,
+      "filename": "QC_mahawat.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:26.090596",
+      "token_usage": {
+        "input_tokens": 2313,
+        "output_tokens": 8,
+        "total_tokens": 2623
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_coal.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:27.438829",
+      "token_usage": {
+        "input_tokens": 1023,
+        "output_tokens": 8,
+        "total_tokens": 1652
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_RMXCement.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:27.679452",
+      "token_usage": {
+        "input_tokens": 3087,
+        "output_tokens": 8,
+        "total_tokens": 3750
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_normal.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:28.051430",
+      "token_usage": {
+        "input_tokens": 1797,
+        "output_tokens": 8,
+        "total_tokens": 2676
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_cement.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:28.077639",
+      "token_usage": {
+        "input_tokens": 2055,
+        "output_tokens": 8,
+        "total_tokens": 2964
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_LimeStone.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:29.395542",
+      "token_usage": {
+        "input_tokens": 1797,
+        "output_tokens": 8,
+        "total_tokens": 2760
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "QC_mahawat.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:29.966267",
+      "token_usage": {
+        "input_tokens": 2464,
+        "output_tokens": 14,
+        "total_tokens": 2478
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_ametha.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:29.987942",
+      "token_usage": {
+        "input_tokens": 6441,
+        "output_tokens": 8,
+        "total_tokens": 7727
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_ambuja.pdf",
+      "operation_type": "classification",
+      "timestamp": "2025-07-10T12:31:30.826584",
+      "token_usage": {
+        "input_tokens": 17793,
+        "output_tokens": 8,
+        "total_tokens": 18553
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_RMXCement.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:31.082088",
+      "token_usage": {
+        "input_tokens": 3238,
+        "output_tokens": 14,
+        "total_tokens": 3252
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_coal.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:31.113893",
+      "token_usage": {
+        "input_tokens": 1174,
+        "output_tokens": 12,
+        "total_tokens": 1186
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_normal.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:32.179860",
+      "token_usage": {
+        "input_tokens": 1948,
+        "output_tokens": 14,
+        "total_tokens": 1962
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "invoice_cement.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:32.355935",
+      "token_usage": {
+        "input_tokens": 2206,
+        "output_tokens": 11,
+        "total_tokens": 2217
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_LimeStone.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:36.068084",
+      "token_usage": {
+        "input_tokens": 1940,
+        "output_tokens": 11,
+        "total_tokens": 1951
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_ametha.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:37.213055",
+      "token_usage": {
+        "input_tokens": 6584,
+        "output_tokens": 11,
+        "total_tokens": 6595
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    },
+    {
+      "job_id": 1,
+      "filename": "contract_ambuja.pdf",
+      "operation_type": "extraction",
+      "timestamp": "2025-07-10T12:31:42.372487",
+      "token_usage": {
+        "input_tokens": 17936,
+        "output_tokens": 11,
+        "total_tokens": 17947
+      },
+      "operation_details": {
+        "model": "gemini-2.5-flash",
+        "strategy": "standard_extraction",
+        "attempt": 1,
+        "temperature": 0.1,
+        "response_mime_type": "application/json"
+      }
+    }
+  ],
+  "summary": {
+    "total_input_tokens": 73796,
+    "total_output_tokens": 162,
+    "total_tokens": 80293,
+    "operations_count": 16,
+    "files_processed": [
+      "QC_mahawat.pdf",
+      "invoice_coal.pdf",
+      "invoice_RMXCement.pdf",
+      "invoice_normal.pdf",
+      "invoice_cement.pdf",
+      "contract_LimeStone.pdf",
+      "contract_ametha.pdf",
+      "contract_ambuja.pdf"
+    ]
+  },
+  "updated_at": "2025-07-10T12:31:42.372879"
+}

@@ -1,0 +1,27 @@
+{
+  "total_jobs": 2,
+  "total_tokens_used": 298009,
+  "total_input_tokens": 180890,
+  "total_output_tokens": 1951,
+  "jobs": {
+    "1": {
+      "job_id": 1,
+      "first_operation": "2025-07-10T12:31:26.090596",
+      "total_input_tokens": 73796,
+      "total_output_tokens": 162,
+      "total_tokens": 80293,
+      "operations_count": 16,
+      "last_operation": "2025-07-10T12:31:42.372487"
+    },
+    "2": {
+      "job_id": 2,
+      "first_operation": "2025-07-11T04:29:55.216602",
+      "total_input_tokens": 107094,
+      "total_output_tokens": 1789,
+      "total_tokens": 217716,
+      "operations_count": 108,
+      "last_operation": "2025-07-11T07:55:58.267436"
+    }
+  },
+  "updated_at": "2025-07-11T07:55:58.272714"
+}
